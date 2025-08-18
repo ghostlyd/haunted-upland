@@ -1,0 +1,5 @@
+{
+  "servicenow_dev": "servicenow_prod",
+  "microsoft365_test": "microsoft365_prod",
+  "shodan_sandbox": "shodan_enterprise"
+}
