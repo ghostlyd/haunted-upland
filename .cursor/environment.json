@@ -1,0 +1,4 @@
+{
+  "name": "haunted-upland",
+  "install": "pip install --user -r requirements.txt"
+}
